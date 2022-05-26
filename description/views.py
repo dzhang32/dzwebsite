@@ -3,7 +3,7 @@ from django.shortcuts import render
 from .models import Description
 
 
-def description_profile(request):
+def description(request):
     description = Description.objects.all()
     context = {"description": description}
 
