@@ -48,13 +48,13 @@ body {
 
 .typewriter {
   width: 14ch;
-  animation: typing 1s steps(14), blink .5s step-end infinite alternate;
+  animation: typing 1.5s steps(14), blink 0.75s step-end infinite alternate;
   white-space: nowrap;
   overflow: hidden;
-  border-right: 3px solid;
+  border-right: 5px solid;
   font-family: monospace;
-  font-size: 10em;
-  color: "white";
+  font-size: 10vmin;
+  color: white;
 }
 
 @keyframes typing {
@@ -70,7 +70,7 @@ body {
 }
 
 .landing-background {
-  background-image: url(https://source.unsplash.com/58Z17lnVS4U/2048x1556);
+  background-image: url(https://source.unsplash.com/F7E2_IQZu9k/2048x1556);
   background-repeat: no-repeat;
   background-size: cover;
   height: 100vh;
