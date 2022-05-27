@@ -5,7 +5,8 @@
 body {
   padding-top: 3rem;
   padding-bottom: 3rem;
-  color: #5a5a5a;
+  color: #243447;
+  font-family: "Roboto", Helvetica;
 }
 
 /* RESPONSIVE CSS
@@ -69,9 +70,29 @@ body {
   }
 }
 
+/* SET LANDING PAGE BACKGROUND
+-------------------------------------------------- */
+
 .landing-background {
   background-image: url(https://source.unsplash.com/kKvQJ6rK6S4/2048x1556);
   background-repeat: no-repeat;
   background-size: cover;
   height: 100vh;
+}
+
+/* SET IMAGE SETTINGS
+-------------------------------------------------- */
+
+.dz_img {
+  border-radius: 350px;
+  border: 3px solid #243447;
+}
+
+/* SET IMAGE SETTINGS
+-------------------------------------------------- */
+
+.fab,
+.ai {
+  color: inherit;
+  text-decoration: none;
 }

@@ -6,11 +6,17 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap v5.2 - dzwebsite</title>
+    <title>dzwebsite</title>
     <!-- inclde the minimal css for boostrap-->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri4tjfHxaWutUpFmBp4vmVor" crossorigin="anonymous">
     <!-- include specific carousel template css-->
     <link href="{% static "css/dzwebsite.css" %}" rel="stylesheet">
+    <!-- include fontawesome css-->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.5.0/css/all.css" integrity="sha384-B4dIYHKNBt8Bc12p+WXckhzcICo0wtJAoU8YZTY5qE0Id1GSseTk6S+L3BlXeVIU" crossorigin="anonymous">
+    <!-- include academic icons (cv, google scholar) css-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+    <!-- include font css-->
+    <link href='http://fonts.googleapis.com/css?family=Roboto:400,300,700' rel='stylesheet' type='text/css'>
     <style>
       .bd-placeholder-img {
         font-size: 1.125rem;
@@ -91,10 +97,9 @@
                 <a class="nav-link" href="#">Projects</a>
               </li>
             </ul>
-            <form class="d-flex" role="search">
-              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
-              <button class="btn btn-outline-success" type="submit">Search</button>
-            </form>
+            <span class="navbar-text px-4">
+              This website is built using Django and Bootstrap 5
+            </span>
           </div>
         </div>
       </nav>
@@ -110,11 +115,12 @@
           <p class="p-1 mt-3", style="font-size: 3vmin; color: black; font-family: monospace">
             I develop robust, user-friendly bioinformatic tools.
           </p>
-
-
-
       </div>
     </main>
+
+    <div class="container">
+      {% block page_content %}{% endblock %}
+    </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js" integrity="sha384-pprn3073KE6tl6bjs2QrFaJGz5/SUsLqktiwsUTF55Jfv3qYSDhgCecCxMW52nD2" crossorigin="anonymous"></script>
   </body>
