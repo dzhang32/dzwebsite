@@ -1,98 +1,62 @@
 /* GLOBAL STYLES
 -------------------------------------------------- */
-/* Padding below the footer and lighter body text */
+/* padding-top - padding so content starts after navbar */
 
 body {
-  padding-top: 3rem;
-  padding-bottom: 3rem;
-  color: #243447;
-  font-family: "Roboto", Helvetica;
+    padding-top: 58px;
+    font-family: "Roboto";
 }
 
-/* RESPONSIVE CSS
+.full-screen {
+    height: calc(100vh - 58px) !important;
+}
+
+/* SETUP LANDING PAGE
 -------------------------------------------------- */
 
-@media (min-width: 40em) {
-
-  /* Bump up size of carousel content */
-  .carousel-caption p {
-    margin-bottom: 1.25rem;
-    font-size: 1.25rem;
-    line-height: 1.4;
-  }
-
-  .featurette-heading {
-    font-size: 50px;
-  }
+.landing {
+    font-family: monospace;
 }
 
-@media (min-width: 62em) {
-  .featurette-heading {
-    margin-top: 7rem;
-  }
+.landing-background {
+    background-image: url(https://source.unsplash.com/kKvQJ6rK6S4/2048x1556);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
 }
 
-/* CUSTOMIZE THE SELECT BUTTON
--------------------------------------------------- */
-
-.btn.btn-outline-success {
-  color: white;
-  border-color: white;
+.dz_img {
+    border-radius: 350px;
+    border: 3px solid #243447;
 }
 
-.btn.btn-outline-success:hover {
-  background: #001f2b;
+.fab,
+.ai {
+    color: inherit;
+    text-decoration: none;
 }
 
 /* CREATE TYPEWRITING EFFECT
 -------------------------------------------------- */
 
 .typewriter {
-  width: 14ch;
-  animation: typing 1.5s steps(14), blink 0.75s step-end infinite alternate;
-  white-space: nowrap;
-  overflow: hidden;
-  border-right: 5px solid;
-  font-family: monospace;
-  font-size: 10vmin;
-  color: black;
+    width: 14ch;
+    animation: typing 1.5s steps(14), blink 0.75s step-end infinite alternate;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 5px solid;
+    font-size: 10vmin;
+    color: black;
 }
 
 @keyframes typing {
-  from {
-    width: 0
-  }
+    from {
+        width: 0
+    }
 }
 
 @keyframes blink {
-  50% {
-    border-color: transparent
-  }
-}
-
-/* SET LANDING PAGE BACKGROUND
--------------------------------------------------- */
-
-.landing-background {
-  background-image: url(https://source.unsplash.com/kKvQJ6rK6S4/2048x1556);
-  background-repeat: no-repeat;
-  background-size: cover;
-  height: 100vh;
-}
-
-/* SET IMAGE SETTINGS
--------------------------------------------------- */
-
-.dz_img {
-  border-radius: 350px;
-  border: 3px solid #243447;
-}
-
-/* SET IMAGE SETTINGS
--------------------------------------------------- */
-
-.fab,
-.ai {
-  color: inherit;
-  text-decoration: none;
+    50% {
+        border-color: transparent
+    }
 }

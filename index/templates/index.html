@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% load static %}
+
+
+{% block page_content %}
+<section class="landing">
+    <div class="landing-background d-flex align-items-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h1 class="typewriter">
+                        Hi, I'm David.
+                    </h1>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12 ps-3">
+                    <h3>I develop robust, user-friendly bioinformatic tools.</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="profile">
+    <div class="profile container">
+        <div class="row my-5">
+            <div class="col-lg-4">
+                <img class="dz_img" src="{% static description.img %}" width="100%">
+                <h1 class="fw-normal mt-2 text-center">{{ description.first_name }} {{ description.surname }}</h2>
+                <h3 class="fw-lighter mt-2 text-center">{{ description.title }}</h2>
+                <h2 class="fw-light mt-2 text-center"><a href={{ description.company_url }}>{{ description.company }}</a></h2>
+                <div class="icon row mt-3">
+                    <div class="col", align="center">
+                        <a href={{ description.github }} class="fab fa-github fa-3x"></a>
+                    </div>
+                    <div class="col", align="center">
+                        <a href={{ description.linkedin }} class="fab fa-linkedin fa-3x"></a>
+                    </div>
+                    <div class="col", align="center">
+                        <a href={{ description.googlescholar }} class="ai ai-google-scholar ai-3x"></a>
+                    </div>
+                    <div class="col", align="center">
+                        <a href={{ description.cv }} class="ai ai-cv ai-3x"></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-8">
+                col
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
