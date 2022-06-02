@@ -1,28 +1,85 @@
+/* DEVTOOLS
+-------------------------------------------------- */
+
+.dev-border {
+    border: 1px solid;
+    border-color: red;
+}
+
+/* GLOBAL COLOURS AND FONTS
+-------------------------------------------------- */
+
+:root {
+    --color-primary: #0876B1;
+    --color-primary-dark: #055681;
+    --color-primary-darker: #034061;
+    --color-primary-light: #2C86B5;
+    --color-primary-lighter: #559EC5;
+    --color-highlight: #FF8B00;
+    --color-highlight-light: #FFA234;
+    --color-highlight-lighter: #FFB966;
+    --font-family-h1: "Roboto";
+    --font-family-h2: "Rubik";
+    --font-family-p: "Nunito";
+}
+
+h1 {
+    font-family: var(--font-family-h1);
+    font-weight: 700;
+    color: var(--color-primary-dark);
+}
+
+h2 {
+    font-family: var(--font-family-h2);
+}
+
+p {
+    font-family: var(--font-family-p);
+}
+
+/* NAVBAR
+-------------------------------------------------- */
+
+:root {
+    --nav-height: 58px;
+}
+
+.navbar {
+    height: var(--nav-height);
+    background-color: var(--color-primary-darker);
+}
+
+.navbar-collapse {
+    font-family: var(--font-family-p);
+}
+
+.menu-anchor {
+    position: relative;
+    top: calc(var(--nav-height) * -1)
+        /* value = height of fixed header */
+}
+
 /* GLOBAL STYLES
 -------------------------------------------------- */
 /* padding-top - padding so content starts after navbar */
 
-body {
-    padding-top: 58px;
-    font-family: "Roboto";
-}
 
-.full-screen {
-    height: calc(100vh - 58px) !important;
+body {
+    padding-top: var(--nav-height);
 }
 
 /* SETUP LANDING PAGE
 -------------------------------------------------- */
 
-.landing {
-    font-family: monospace;
-}
-
 .landing-background {
-    background-image: url(https://source.unsplash.com/kKvQJ6rK6S4/2048x1556);
+    background-position: right;
     background-repeat: no-repeat;
     background-size: cover;
-    height: 100vh;
+    height: calc(100vh - var(--nav-height));
+}
+
+.spacer {
+    height: 30vh
 }
 
 .profile {
@@ -37,6 +94,7 @@ body {
 }
 
 .fab,
+.fas,
 .ai {
     color: inherit;
     text-decoration: none;
