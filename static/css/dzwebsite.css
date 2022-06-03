@@ -40,6 +40,14 @@ p {
     color: var(--color-highlight);
 }
 
+a {
+    color: var(--color-primary);
+}
+
+a:hover {
+    color: var(--color-primary-dark);
+}
+
 /* NAVBAR
 -------------------------------------------------- */
 
@@ -124,23 +132,91 @@ p {
     font-size: 24px;
 }
 
-.profile-company a:link {
-    color: var(--color-primary);
-}
-
 .profile-company a:hover {
     color: var(--color-primary-dark);
 }
 
 .fab,
-.fas,
 .ai {
     color: inherit;
     text-decoration: none;
 }
 
 .fab:hover,
-.fas:hover,
 .ai:hover {
     color: var(--color-primary-dark);
+}
+
+/* TIMELINE
+-------------------------------------------------- */
+
+.timeline-steps {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap
+}
+
+.timeline-steps .timeline-step {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    margin-top: 1em;
+}
+
+@media (min-width:0px) {
+    .timeline-steps .timeline-step:not(:last-child):after {
+        content: "";
+        display: block;
+        border-top: .2rem solid var(--color-primary-dark);
+        width: 5rem;
+        position: absolute;
+        left: 6rem;
+        top: .55rem
+    }
+
+    .timeline-steps .timeline-step:not(:first-child):before {
+        content: "";
+        display: block;
+        border-top: .2rem solid var(--color-primary-dark);
+        width: 5em;
+        position: absolute;
+        right: 6rem;
+        top: .55rem
+    }
+
+    .timeline-steps .timeline-step:first-child:before {
+        content: "";
+        display: block;
+        border-top: .2rem dotted var(--color-primary-dark);
+        width: 5em;
+        position: absolute;
+        right: 6rem;
+        top: .55rem
+    }
+
+    .timeline-steps .timeline-step:last-child:after {
+        content: "";
+        display: block;
+        border-top: .2rem dotted var(--color-primary-dark);
+        width: 5rem;
+        position: absolute;
+        left: 6rem;
+        top: .55rem
+    }
+}
+
+.timeline-steps .timeline-content {
+    width: 10rem;
+    text-align: center
+}
+
+.timeline-steps .timeline-content .inner-circle:before {
+    content: "";
+    background-color: var(--color-highlight);
+    display: inline-block;
+    height: 1.5rem;
+    width: 1.5rem;
+    border-radius: 1.5rem;
+    border: 3px solid var(--color-primary-dark);
 }
