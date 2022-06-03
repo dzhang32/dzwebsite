@@ -1,5 +1,5 @@
 /* using jquery select the correct element classes inside the .navbar */
-$('.nav-link, .navbar-brand, .fas').click(function () {
+$('.nav-link, .navbar-brand, .fas, .landing-scroll-button').click(function () {
     /* extract the href */
     var sectionTo = $(this).attr('href');
 
