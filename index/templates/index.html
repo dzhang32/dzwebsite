@@ -3,7 +3,7 @@
 
 
 {% block page_content %}
-<section class="landing", id="landing">
+<section id="landing">
     <div class="container-fluid landing-background", style="background-image: url('{% static "landing/background.jpg" %}')">
         <div class="container">
             <div class="row landing-text-box">
@@ -31,14 +31,22 @@
 </section>
 
 <section id="profile">
-    <div class="profile container">
+    <div class="container profile">
         <div class="row">
-            <div class="col-lg-6 text-center">
-                <img class="dz_img" src="{% static description.img %}" width="80%">
-                <h1 class="fw-normal mt-4">{{ description.first_name }} {{ description.surname }}</h2>
-                <h3 class="fw-lighter mt-2">{{ description.title }}</h2>
-                <h2 class="fw-light mt-2"><a href={{ description.company_url }}>{{ description.company }}</a></h2>
-                <div class="icon row mt-4 text-center">
+            <div class="col-lg-4 text-center">
+                <img class="dz-img" src="{% static description.img %}" width="80%">
+            </div>
+            <div class="col-lg-8">
+                <h1>My story</h2>
+                <p class="fw-normal mt-4">{{ description.description }}</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-4 text-center">
+                <h1 class="mt-4 profile-name">{{ description.first_name }} {{ description.surname }}</h1>
+                <h2 class="mt-2 px-5 profile-company">{{ description.title }}</h2>
+                <h2 class="mt-2 profile-company"><a href={{ description.company_url }}>{{ description.company }}</a></h2>
+                <div class="icon row mt-4 text-center profile-icons">
                     <div class="col"></div>
                     <div class="col">
                         <a href={{ description.github }} class="fab fa-github fa-3x"></a>
@@ -55,12 +63,8 @@
                     <div class="col"></div>
                 </div>
             </div>
-            <div class="col-lg-6">
-                <div class="row">
-                    <div class="col">
-                        <h1 class="fw-normal mt-4">{{ description.description }}</h2>
-                    </div>
-                </div>
+            <div class="col-lg-8">
+                <h1 class="mt-4">Timeline</h1>
             </div>
         </div>
     </div>
