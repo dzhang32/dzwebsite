@@ -25,11 +25,11 @@
 
 h1 {
     font-family: var(--font-family-h1);
-    font-weight: 700;
 }
 
 h2 {
     font-family: var(--font-family-h2);
+    font-weight: 200;
 }
 
 p {
@@ -64,7 +64,7 @@ p {
     font-family: var(--font-family-p);
 }
 
-/* SETUP LANDING PAGE
+/* LANDING PAGE
 -------------------------------------------------- */
 
 .landing-background {
@@ -81,6 +81,7 @@ p {
 
 .landing-title {
     font-size: 64px;
+    font-weight: 700;
 }
 
 .landing-desc {
@@ -105,9 +106,30 @@ p {
 /* PROFILE
 -------------------------------------------------- */
 
-.dz_img {
+.profile {
+    height: 100vh;
+    padding-top: 20vh;
+}
+
+.dz-img {
     border-radius: 350px;
-    border: 3px solid #243447;
+    border: 3px solid var(--color-primary-dark);
+}
+
+.profile-name {
+    font-size: 38px;
+}
+
+.profile-company {
+    font-size: 24px;
+}
+
+.profile-company a:link {
+    color: var(--color-primary);
+}
+
+.profile-company a:hover {
+    color: var(--color-primary-dark);
 }
 
 .fab,
@@ -115,4 +137,10 @@ p {
 .ai {
     color: inherit;
     text-decoration: none;
+}
+
+.fab:hover,
+.fas:hover,
+.ai:hover {
+    color: var(--color-primary-dark);
 }
