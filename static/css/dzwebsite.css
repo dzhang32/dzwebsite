@@ -72,10 +72,10 @@ p {
     background-position: left;
     background-repeat: no-repeat;
     background-size: cover;
+    color: white;
 }
 
 .landing-text-box {
-    color: white;
     padding-top: 30vh;
 }
 
@@ -86,6 +86,20 @@ p {
 .landing-desc {
     font-size: 40px;
     font-weight: 200;
+}
+
+.landing-scroll {
+    padding-top: 30vh;
+    align-items: center;
+}
+
+.landing-scroll-button {
+    color: grey;
+    font-size: 25px;
+}
+
+.landing-scroll-button:hover {
+    color: white;
 }
 
 /* PROFILE
@@ -101,29 +115,4 @@ p {
 .ai {
     color: inherit;
     text-decoration: none;
-}
-
-/* CREATE TYPEWRITING EFFECT
--------------------------------------------------- */
-
-.typewriter {
-    width: 14ch;
-    animation: typing 1.5s steps(14), blink 0.75s step-end infinite alternate;
-    white-space: nowrap;
-    overflow: hidden;
-    border-right: 5px solid;
-    font-size: 10vmin;
-    color: black;
-}
-
-@keyframes typing {
-    from {
-        width: 0
-    }
-}
-
-@keyframes blink {
-    50% {
-        border-color: transparent
-    }
 }
