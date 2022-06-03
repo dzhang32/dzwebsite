@@ -8,3 +8,19 @@ $('.nav-link, .navbar-brand, .fas, .landing-scroll-button').click(function () {
         scrollTop: $(sectionTo).offset().top
     }, 1000); /* this is the time taken to reach the other section */
 });
+
+$(function () {
+    $(document).scroll(function () {
+
+        /* grab the elements required */
+        var $nav_link = $(".nav-link");
+        var $nav_toggler = $(".navbar-toggler");
+        var $nav_brand = $(".navbar-brand");
+        var $landing_background = $(".landing-background");
+
+        /* shift the status to scrolled if scroll past 90% of landing background height */
+        $nav_link.toggleClass("scrolled", $(this).scrollTop() > $landing_background.height() * 0.9);
+        $nav_toggler.toggleClass("scrolled", $(this).scrollTop() > $landing_background.height() * 0.9);
+        $nav_brand.toggleClass("scrolled", $(this).scrollTop() > $landing_background.height() * 0.9);
+    });
+});
