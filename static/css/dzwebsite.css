@@ -26,7 +26,6 @@
 h1 {
     font-family: var(--font-family-h1);
     font-weight: 700;
-    color: var(--color-primary-dark);
 }
 
 h2 {
@@ -35,6 +34,10 @@ h2 {
 
 p {
     font-family: var(--font-family-p);
+}
+
+.hl-1 {
+    color: var(--color-highlight);
 }
 
 /* NAVBAR
@@ -46,47 +49,47 @@ p {
 
 .navbar {
     height: var(--nav-height);
-    background-color: var(--color-primary-darker);
+    margin: 2.5% 3.5%;
 }
 
-.navbar-collapse {
+.navbar-toggler {
+    color: white;
+    border: none;
+}
+
+.nav-link {
+    color: white;
+    padding-right: 10px;
+    text-align: right;
     font-family: var(--font-family-p);
-}
-
-.menu-anchor {
-    position: relative;
-    top: calc(var(--nav-height) * -1)
-        /* value = height of fixed header */
-}
-
-/* GLOBAL STYLES
--------------------------------------------------- */
-/* padding-top - padding so content starts after navbar */
-
-
-body {
-    padding-top: var(--nav-height);
 }
 
 /* SETUP LANDING PAGE
 -------------------------------------------------- */
 
 .landing-background {
-    background-position: right;
+    height: 100vh;
+    background-position: left;
     background-repeat: no-repeat;
     background-size: cover;
-    height: calc(100vh - var(--nav-height));
 }
 
-.spacer {
-    height: 30vh
+.landing-text-box {
+    color: white;
+    padding-top: 30vh;
 }
 
-.profile {
-    /* minus the navbar size */
-    height: 95vh;
-    padding-top: 10vh;
+.landing-title {
+    font-size: 64px;
 }
+
+.landing-desc {
+    font-size: 40px;
+    font-weight: 200;
+}
+
+/* PROFILE
+-------------------------------------------------- */
 
 .dz_img {
     border-radius: 350px;

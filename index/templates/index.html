@@ -4,15 +4,20 @@
 
 {% block page_content %}
 <section class="landing", id="landing">
-    <div class="container-fluid landing-background dev-border", style="background-image: url('{% static "landing/background.jpg" %}')">
-        <div class="row">
-            <div class="col-lg-4 dev-border">
-                <h1>
-                    Hi, I'm David.
-                </h1>
-                <h2>I develop robust, user-friendly bioinformatic tools.</h2>
-            </div>
-            <div class="col-lg-8 dev-border">
+    <div class="container-fluid landing-background", style="background-image: url('{% static "landing/background.jpg" %}')">
+        <div class="container">
+            <div class="row landing-text-box">
+                <div class="col-lg-10">
+                    <h1 class="landing-title">
+                        Hi, I'm David.
+                    </h1>
+                    <h2 class="landing-desc">
+                        I build
+                        <span class="hl-1">robust</span>,
+                        <span class="hl-1">user-friendly</span>
+                        bioinformatic tools.
+                    </h2>
+                </div>
             </div>
         </div>
     </div>
