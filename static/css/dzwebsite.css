@@ -72,6 +72,19 @@ a:hover {
     font-family: var(--font-family-p);
 }
 
+.nav-link.scrolled,
+.navbar-toggler.scrolled,
+.navbar-brand.scrolled {
+    color: var(--color-primary-dark);
+    transition: color 200ms linear;
+}
+
+.nav-link,
+.navbar-toggler,
+.navbar-brand {
+    transition: color 200ms linear;
+}
+
 /* LANDING PAGE
 -------------------------------------------------- */
 
@@ -116,7 +129,7 @@ a:hover {
 
 .profile {
     height: 100vh;
-    padding-top: 20vh;
+    padding: 15vh 0;
 }
 
 .dz-img {
@@ -172,7 +185,7 @@ a:hover {
         width: 5rem;
         position: absolute;
         left: 6rem;
-        top: .55rem
+        top: .6rem
     }
 
     .timeline-steps .timeline-step:not(:first-child):before {
@@ -182,7 +195,7 @@ a:hover {
         width: 5em;
         position: absolute;
         right: 6rem;
-        top: .55rem
+        top: .6rem
     }
 
     .timeline-steps .timeline-step:first-child:before {
@@ -192,7 +205,7 @@ a:hover {
         width: 5em;
         position: absolute;
         right: 6rem;
-        top: .55rem
+        top: .6rem
     }
 
     .timeline-steps .timeline-step:last-child:after {
@@ -202,7 +215,7 @@ a:hover {
         width: 5rem;
         position: absolute;
         left: 6rem;
-        top: .55rem
+        top: .6rem
     }
 }
 
