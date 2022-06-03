@@ -4,6 +4,7 @@
 
 {% block page_content %}
 <section id="landing">
+    <!-- add landing background with landing text -->
     <div class="container-fluid landing-background", style="background-image: url('{% static "landing/background.jpg" %}')">
         <div class="container">
             <div class="row landing-text-box">
@@ -19,6 +20,7 @@
                     </h2>
                 </div>
             </div>
+            <!-- add button to scroll down to profile -->
             <div class="row landing-scroll justify-content-center">
                 <div class="col-lg-4 text-center">
                     <a class="landing-scroll-button", href="#profile">
@@ -33,16 +35,9 @@
 <section id="profile">
     <div class="container profile">
         <div class="row">
+            <!-- include profile picture and links -->
             <div class="col-lg-4 text-center">
                 <img class="dz-img" src="{% static description.img %}" width="80%">
-            </div>
-            <div class="col-lg-8">
-                <h1>My story</h2>
-                <p class="fw-normal mt-4">{{ description.description }}</p>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-lg-4 text-center">
                 <h1 class="mt-4 profile-name">{{ description.first_name }} {{ description.surname }}</h1>
                 <h2 class="mt-2 px-5 profile-company">{{ description.title }}</h2>
                 <h2 class="mt-2 profile-company"><a href={{ description.company_url }}>{{ description.company }}</a></h2>
@@ -63,8 +58,60 @@
                     <div class="col"></div>
                 </div>
             </div>
-            <div class="col-lg-8">
-                <h1 class="mt-4">Timeline</h1>
+            <!-- include description and my timeline -->
+            <div class="col-lg-8 mt-4">
+                <h1>My story</h2>
+                <p class="fw-normal">{{ description.description }}</p>
+                <div class="container mt-4">
+                    <div class="row">
+                        <div class="col">
+                            <div class="timeline-steps aos-init aos-animate">
+                                <div class="timeline-step">
+                                    <div class="timeline-content">
+                                        <div class="inner-circle"></div>
+                                        <h2 class="mt-3 mb-1">2012</h2>
+                                        <p class="mb-0 mb-lg-0">BSc Biomedical Science</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-step">
+                                    <div class="timeline-content">
+                                        <div class="inner-circle"></div>
+                                        <h2 class="mt-3 mb-1">2015</h2>
+                                        <p class="mb-0 mb-lg-0">MSc Neuroscience</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-step">
+                                    <div class="timeline-content">
+                                        <div class="inner-circle"></div>
+                                        <h2 class="mt-3 mb-1">2016</h2>
+                                        <p class="mb-0 mb-lg-0">Research technician</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-step">
+                                    <div class="timeline-content">
+                                        <div class="inner-circle"></div>
+                                        <h2 class="mt-3 mb-1">2017</h2>
+                                        <p class="mb-0 mb-lg-0">PhD Bioinformatics</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-step">
+                                    <div class="timeline-content">
+                                        <div class="inner-circle"></div>
+                                        <h2 class="mt-3 mb-1">2022</h2>
+                                        <p class="mb-0 mb-lg-0">Machine Learning Engineer</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-step">
+                                    <div class="timeline-content">
+                                        <div class="inner-circle"></div>
+                                        <h2 class="mt-3 mb-1">2022</h2>
+                                        <p class="mb-0 mb-lg-0">Bioinformatics Software Engineer</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
