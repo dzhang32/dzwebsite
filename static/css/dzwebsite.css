@@ -45,7 +45,7 @@ a {
 }
 
 a:hover {
-    color: var(--color-primary-dark);
+    color: var(--color-primary-darker);
 }
 
 /* NAVBAR
@@ -116,20 +116,19 @@ a:hover {
 }
 
 .landing-scroll-button {
-    color: grey;
+    color: white;
     font-size: 25px;
 }
 
 .landing-scroll-button:hover {
-    color: white;
+    color: #f1f1f1d7;
 }
 
 /* PROFILE
 -------------------------------------------------- */
 
 .profile {
-    height: 100vh;
-    padding: 15vh 0;
+    padding: 17.5vh 0;
 }
 
 .dz-img {
@@ -232,4 +231,24 @@ a:hover {
     width: 1.5rem;
     border-radius: 1.5rem;
     border: 3px solid var(--color-primary-dark);
+}
+
+/* CONTACT
+-------------------------------------------------- */
+
+.contact {
+    background-color: var(--color-primary-lighter);
+}
+
+.contact-text {
+    color: white;
+    padding: 8vh 0;
+}
+
+.contact-button {
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 10px 10px;
+    color: white;
+    text-decoration: none;
 }
