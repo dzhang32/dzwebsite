@@ -18,9 +18,10 @@
     --color-highlight: #FF8B00;
     --color-highlight-light: #FFA234;
     --color-highlight-lighter: #FFB966;
-    --font-family-h1: "Roboto";
-    --font-family-h2: "Rubik";
-    --font-family-p: "Nunito";
+    --color-highlight-plain: #f1f1f1d7;
+    --font-family-h1: "Hahmlet";
+    --font-family-h2: "Roboto";
+    --font-family-p: "Hind Guntur";
 }
 
 h1 {
@@ -121,7 +122,7 @@ a:hover {
 }
 
 .landing-scroll-button:hover {
-    color: #f1f1f1d7;
+    color: var(--color-highlight-plain);
 }
 
 /* PROFILE
@@ -231,6 +232,12 @@ a:hover {
     width: 1.5rem;
     border-radius: 1.5rem;
     border: 3px solid var(--color-primary-dark);
+}
+
+
+.project-title {
+    background-color: var(--color-highlight-plain);
+    margin: 0 0;
 }
 
 /* CONTACT
