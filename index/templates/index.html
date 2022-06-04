@@ -118,23 +118,29 @@
 
 <section id="projects">
     <div class="container-fluid projects p-0">
-        <div class="container-fluid project-title">
-            <div class="row justify-content-center">
-                <div class="col-lg-4 dev-border text-center">
-                    <h1>Featured Projects</h1>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-12">
-                    <p>During my academic experience and through side projects I have released several projects (including this website). Below detail the three I'm most fond of: </p>
-                </div>
-            </div>
-            <div class="row project">
-                <div class="col-lg-12">
+        {% for project in projects %}
+        {% if forloop.counter|divisibleby:2 %}
+        <!-- first container is needed for the background colour (grey for even) -->
+        <div class="container-fluid">
+        {% else %}
+        <div class="container-fluid projects-background-odd">
+        {% endif %}
+            <!-- second makes sure the margin matches the above sections -->
+            <div class="container projects-card">
+                <div class="row text-start">
+                    <div class="col-lg-6 projects-col-image">
+                        <img class = "projects-image" src="{% static project.file %}">
+                    </div>
+                    <!-- make text ordered first on larger screens -->
+                    <div class="col-lg-6 projects-text-col order-lg-first">
+                        <h2>{{ project.title }}</h2>
+                        <p>{{ project.description }}</p>
 
+                    </div>
                 </div>
             </div>
         </div>
+        {% endfor %}
     </div>
 </section>
 

@@ -235,9 +235,26 @@ a:hover {
 }
 
 
-.project-title {
+/* PROJECTS
+-------------------------------------------------- */
+
+.projects-background-odd {
     background-color: var(--color-highlight-plain);
     margin: 0 0;
+}
+
+.projects-text-col {
+    align-self: center;
+}
+
+.projects-col-image {
+    text-align: center;
+}
+
+.projects-image {
+    height: 30vh;
+    margin: 5vh 0;
+
 }
 
 /* CONTACT
