@@ -49,6 +49,19 @@ a:hover {
     color: var(--color-primary-darker);
 }
 
+.fab,
+.fas,
+.ai {
+    color: inherit;
+    text-decoration: none;
+}
+
+.fas:hover,
+.fab:hover,
+.ai:hover {
+    color: var(--color-primary-dark);
+}
+
 /* NAVBAR
 -------------------------------------------------- */
 
@@ -149,17 +162,6 @@ a:hover {
     color: var(--color-primary-dark);
 }
 
-.fab,
-.ai {
-    color: inherit;
-    text-decoration: none;
-}
-
-.fab:hover,
-.ai:hover {
-    color: var(--color-primary-dark);
-}
-
 /* TIMELINE
 -------------------------------------------------- */
 
@@ -181,7 +183,7 @@ a:hover {
     .timeline-steps .timeline-step:not(:last-child):after {
         content: "";
         display: block;
-        border-top: .2rem solid var(--color-primary-dark);
+        border-top: 3px solid var(--color-primary-dark);
         width: 5rem;
         position: absolute;
         left: 6rem;
@@ -191,7 +193,7 @@ a:hover {
     .timeline-steps .timeline-step:not(:first-child):before {
         content: "";
         display: block;
-        border-top: .2rem solid var(--color-primary-dark);
+        border-top: 3px solid var(--color-primary-dark);
         width: 5em;
         position: absolute;
         right: 6rem;
@@ -201,7 +203,7 @@ a:hover {
     .timeline-steps .timeline-step:first-child:before {
         content: "";
         display: block;
-        border-top: .2rem dotted var(--color-primary-dark);
+        border-top: 3px dotted var(--color-primary-dark);
         width: 5em;
         position: absolute;
         right: 6rem;
@@ -211,7 +213,7 @@ a:hover {
     .timeline-steps .timeline-step:last-child:after {
         content: "";
         display: block;
-        border-top: .2rem dotted var(--color-primary-dark);
+        border-top: 3px dotted var(--color-primary-dark);
         width: 5rem;
         position: absolute;
         left: 6rem;
@@ -255,6 +257,19 @@ a:hover {
     height: 30vh;
     margin: 5vh 0;
 
+}
+
+.projects-tech-links-cont {
+    padding: 0 0;
+}
+
+.projects-tech {
+    border: 3px solid;
+    border-radius: 3px;
+    background-color: var(--color-highlight-lighter);
+    border-color: var(--color-primary-dark);
+    padding: 0.5% 2% 0% 2%;
+    display: inline-flex;
 }
 
 /* CONTACT
