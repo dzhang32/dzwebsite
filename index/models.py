@@ -24,7 +24,7 @@ class Description(models.Model):
 class Projects(models.Model):
     title = models.CharField(max_length=50)
     technologies = models.ManyToManyField("Technologies", related_name="projects")
-    description = models.CharField(max_length=50)
+    description = models.CharField(max_length=1000)
     github = models.URLField(blank=True, null=True)
     publication = models.URLField(blank=True, null=True)
     file = models.FilePathField(path="/projects")
