@@ -3,6 +3,7 @@
 
 
 {% block page_content %}
+
 <section id="landing">
     <!-- add landing background with landing text -->
     <div class="container-fluid landing-background", style="background-image: url('{% static "landing/background.jpg" %}')">
@@ -121,15 +122,21 @@
         {% for project in projects %}
         {% if forloop.counter|divisibleby:2 %}
         <!-- first container is needed for the background colour (grey for even) -->
-        <div class="container-fluid">
+        <div class="container-fluid projects-cont">
         {% else %}
-        <div class="container-fluid projects-background-odd">
+        <div class="container-fluid projects-cont projects-background-odd">
         {% endif %}
             <!-- second makes sure the margin matches the above sections -->
             <div class="container projects-card">
                 <div class="row text-start">
                     <div class="col-lg-6 projects-col-image">
-                        <img class = "projects-image" src="{% static project.file %}">
+                        {% if project.file_img_vid == "img" %}
+                        <img class="projects-img-vid img-fluid" src="{% static project.file %}">
+                        {% else %}
+                        <video controls="controls" class="projects-img-vid img-fluid">
+                            <source src="{% static project.file %}">
+                        </video>
+                        {% endif %}
                     </div>
                     <!-- make text ordered first on larger screens -->
                     <div class="col-lg-6 projects-text-col order-lg-first">
@@ -144,7 +151,7 @@
                                 </div>
                             </div>
                             <div class="row">
-                                <div class="col-1 pe-5">
+                                <div class="col-1 projects-github-col">
                                     {% if project.github is not None %}
                                     <a href={{ project.github }} class="fab fa-github fa-3x"></a>
                                     {% endif %}
@@ -168,16 +175,16 @@
 <section id="contact">
     <div class="container-fluid contact">
         <div class="container">
-            <div class="row contact-text justify-content-center">
-                <div class="col-lg-8 text-center">
+            <div class="row contact-text-row">
+                <div class="col-lg-8">
                     <h2 class="mb-4">Have a question? Want to collaborate? Or just chat?</h2>
                     <a class="contact-button" href = "mailto: dyzhang32@gmail.com">
-                        Reach out &nbsp <i class="fas fa-paper-plane fa-lg"></i>
+                        Reach out <i class="fas fa-paper-plane fa-lg"></i>
                     </a>
                 </div>
             </div>
             <hr class="mt-2">
-            <div class="row justify-content-lg-between">
+            <div class="row justify-content-lg-between contact-footer-row">
                 <div class="col-lg-4">
                     <p>&copy; Copyright 2022, David Zhang</p>
                 </div>

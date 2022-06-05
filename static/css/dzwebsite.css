@@ -56,12 +56,6 @@ a:hover {
     text-decoration: none;
 }
 
-.fas:hover,
-.fab:hover,
-.ai:hover {
-    color: var(--color-primary-dark);
-}
-
 /* NAVBAR
 -------------------------------------------------- */
 
@@ -79,12 +73,19 @@ a:hover {
     border: none;
 }
 
+.navbar-toggler:hover {
+    color: white;
+    border: none;
+}
+
+
 .nav-link {
     color: white;
     padding-right: 10px;
     text-align: right;
     font-family: var(--font-family-p);
 }
+
 
 .nav-link.scrolled,
 .navbar-toggler.scrolled,
@@ -240,9 +241,12 @@ a:hover {
 /* PROJECTS
 -------------------------------------------------- */
 
+.projects-cont {
+    padding: 10vh 0;
+}
+
 .projects-background-odd {
     background-color: var(--color-highlight-plain);
-    margin: 0 0;
 }
 
 .projects-text-col {
@@ -253,9 +257,10 @@ a:hover {
     text-align: center;
 }
 
-.projects-image {
+.projects-img-vid {
+    width: auto;
     height: 30vh;
-    margin: 5vh 0;
+    margin: 2.5vh 0;
 
 }
 
@@ -269,7 +274,12 @@ a:hover {
     background-color: var(--color-highlight-lighter);
     border-color: var(--color-primary-dark);
     padding: 0.5% 2% 0% 2%;
+    margin-bottom: 20px;
     display: inline-flex;
+}
+
+.projects-github-col {
+    margin-right: 10px;
 }
 
 /* CONTACT
@@ -279,10 +289,13 @@ a:hover {
     background-color: var(--color-primary-lighter);
 }
 
-.contact-text {
+.contact-text-row {
     color: white;
-    padding: 8vh 0;
+    padding: 4vh 0;
+    justify-content: center;
+    text-align: center;
 }
+
 
 .contact-button {
     border: 1px solid white;

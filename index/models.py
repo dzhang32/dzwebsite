@@ -1,3 +1,5 @@
+import os
+
 from django.db import models
 
 
@@ -28,6 +30,24 @@ class Projects(models.Model):
     file = models.FilePathField(path="/projects")
     order = models.IntegerField()
     favourite = models.BooleanField(default=False)
+
+    def file_img_vid(self) -> str:
+        """Classify self.file as an image or video based on it's extension.
+
+        This is in the Django template to determine how to insert the media for each
+        project into the html.
+
+        Returns
+        -------
+        str
+            either "img" or "vid"
+        """
+        _, ext = os.path.splitext(self.file)
+
+        if ext in [".png", ".jpg", ".svg"]:
+            return "img"
+        elif ext == ".m4v":
+            return "vid"
 
     def __str__(self):
         return self.title
