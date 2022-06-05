@@ -125,20 +125,6 @@ a:hover {
     font-weight: 200;
 }
 
-.landing-scroll {
-    padding-top: 30vh;
-    align-items: center;
-}
-
-.landing-scroll-button {
-    color: white;
-    font-size: 25px;
-}
-
-.landing-scroll-button:hover {
-    color: var(--color-highlight-plain);
-}
-
 /* PROFILE
 -------------------------------------------------- */
 
