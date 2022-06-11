@@ -1,30 +1,29 @@
 {% load static %}
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>dzhang32</title>
-    <!-- use CDN to include external css files -->
+    <!-- use CDN to include external css files for bootstrap and icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri4tjfHxaWutUpFmBp4vmVor" crossorigin="anonymous">
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.5.0/css/all.css"
         integrity="sha384-B4dIYHKNBt8Bc12p+WXckhzcICo0wtJAoU8YZTY5qE0Id1GSseTk6S+L3BlXeVIU" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
     <!-- importing fonts from google -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@300;400;700&family=Roboto:wght@300;400;700&family=Hind+Guntur:wght@300;400;700&display=swap" rel="stylesheet">
-    <!-- include my own css styling-->
+    <!-- include my own custom css styling-->
     <link href="{% static "css/dzwebsite.css" %}" rel="stylesheet">
 </head>
 
 <body>
-    <!-- needed for smooth scrolling to top of page -->
+    <!-- empty div element needed for smooth scrolling to top of page -->
     <div id="top" class="menu-anchor"><!-- empty anchor element --></div>
     <header>
+        <!-- navbar -->
         <nav class="navbar navbar-dark fixed-top">
             <div class="container-fluid">
                 <a class="navbar-brand" href="#top">
@@ -51,13 +50,15 @@
         </nav>
     </header>
     <main>
+        <!-- include a template html -->
         {% block page_content %}{% endblock %}
     </main>
 
-    <!-- load jquery for any custom js scripts -->
+    <!-- load jquery for any custom .js scripts -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-    <!-- this has to be imported after jquery is loaded -->
+    <!-- custom jquery has to be imported after jquery is loaded (above) -->
     <script src="{% static 'js/dzwebsite.js' %}"></script>
+    <!-- load the required bootstrap cdns -->
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.5/dist/umd/popper.min.js" integrity="sha384-Xe+8cL9oJa6tN/veChSP7q+mnSPaj5Bcu9mPX5F5xIGE0DVittaqT5lorf0EI7Vk" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.min.js" integrity="sha384-kjU+l4N0Yf4ZOJErLsIcvOU2qSb74wXpOhqTvwVx3OElZRweTnQ6d31fXEoRD1Jy" crossorigin="anonymous"></script>
 </body>
