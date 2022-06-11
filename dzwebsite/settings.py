@@ -10,7 +10,6 @@ For the full list of settings and their values, see
 https://docs.djangoproject.com/en/4.0/ref/settings/
 """
 
-import os
 from pathlib import Path
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
@@ -26,7 +25,7 @@ DEBUG = False
 ALLOWED_HOSTS = [".herokuapp.com"]
 
 # uncomment out if you want to run locally using python manage.py runserver
-# SECRET_KEY="arbitrary_key"
+# SECRET_KEY = "arbitrary_key"
 
 # Application definition
 
