@@ -108,6 +108,7 @@ a:hover {
     background-position: left;
     background-repeat: no-repeat;
     background-size: cover;
+    background-color: var(--color-primary-darker);
     color: white;
 }
 
