@@ -25,6 +25,8 @@ DEBUG = False
 
 ALLOWED_HOSTS = [".herokuapp.com"]
 
+# uncomment out if you want to run locally using python manage.py runserver
+# SECRET_KEY="arbitrary_key"
 
 # Application definition
 
