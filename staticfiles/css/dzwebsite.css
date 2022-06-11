@@ -108,6 +108,7 @@ a:hover {
     background-position: left;
     background-repeat: no-repeat;
     background-size: cover;
+    background-color: var(--color-primary-darker);
     color: white;
 }
 
@@ -123,20 +124,6 @@ a:hover {
 .landing-desc {
     font-size: 40px;
     font-weight: 200;
-}
-
-.landing-scroll {
-    padding-top: 30vh;
-    align-items: center;
-}
-
-.landing-scroll-button {
-    color: white;
-    font-size: 25px;
-}
-
-.landing-scroll-button:hover {
-    color: var(--color-highlight-plain);
 }
 
 /* PROFILE
@@ -276,10 +263,6 @@ a:hover {
     padding: 0.5% 2% 0% 2%;
     margin-bottom: 20px;
     display: inline-flex;
-}
-
-.projects-github-col {
-    margin-right: 10px;
 }
 
 /* CONTACT
