@@ -1,3 +1,4 @@
+<!-- insures that the base.html is included before this template -->
 {% extends "base.html" %}
 {% load static %}
 
@@ -5,7 +6,8 @@
 {% block page_content %}
 
 <section id="landing">
-    <!-- add landing background with landing text -->
+    <!-- add landing background image with landing text -->
+    <!-- using style here over .css as the image url requires loading from static files -->
     <div class="container-fluid landing-background", style="background-image: url('{% static "landing/background.jpg" %}')">
         <div class="container">
             <div class="row landing-text-box">
@@ -15,6 +17,7 @@
                     </h1>
                     <h2 class="landing-desc">
                         I build
+                        <!-- highlight the key words in othe highlight colour -->
                         <span class="hl-1">robust</span>,
                         <span class="hl-1">user-friendly</span>
                         bioinformatic tools.
@@ -28,12 +31,14 @@
 <section id="profile">
     <div class="container profile">
         <div class="row">
-            <!-- include profile picture and links -->
             <div class="col-lg-4 text-center">
+                <!-- include profile picture -->
                 <img class="dz-img" src="{% static description.img %}" width="80%">
+                <!-- include profile details -->
                 <h1 class="mt-4 profile-name">{{ description.first_name }} {{ description.surname }}</h1>
                 <h2 class="mt-2 px-5 profile-company">{{ description.title }}</h2>
                 <h2 class="mt-2 profile-company"><a href={{ description.company_url }}>{{ description.company }}</a></h2>
+                <!-- include icons to e.g. github, cv etc -->
                 <div class="icon row mt-4 text-center profile-icons">
                     <div class="col"></div>
                     <div class="col">
@@ -51,7 +56,7 @@
                     <div class="col"></div>
                 </div>
             </div>
-            <!-- include description and timeline -->
+            <!-- include description -->
             <div class="col-lg-8 mt-4">
                 <p class="mx-4 text-lg-start text-center">
                     <b> I enjoy developing software that uses biological data to improve patient lives.</b>
@@ -61,6 +66,7 @@
                     Always eager to dive into new languages and technologies, I explore these wherever possible in my work and through side projects; five of my favourite are displayed on this website.
                     For a full list of my software projects and publications, check out my <a href="https://dzhang32.github.io/cv/#software-programming">CV</a> or <a href="https://scholar.google.com/citations?user=PAcm4wUAAAAJ&hl=en">Google scholar</a> page.
                 </p>
+                <!-- include timeline -->
                 <div class="container mt-4">
                     <div class="row">
                         <div class="col">
@@ -110,8 +116,11 @@
                             </div>
                         </div>
                     </div>
+                <!-- timeline -->
                 </div>
+            <!-- description and timeline col -->
             </div>
+        <!-- profile row -->
         </div>
     </div>
 </section>
@@ -119,16 +128,18 @@
 <section id="projects">
     <div class="container-fluid projects p-0">
         {% for project in projects %}
+        <!-- differentiating the even/odd, to add grey background to odd -->
         {% if forloop.counter|divisibleby:2 %}
-        <!-- first container is needed for the background colour (grey for even) -->
         <div class="container-fluid projects-cont">
         {% else %}
         <div class="container-fluid projects-cont projects-background-odd">
         {% endif %}
-            <!-- second makes sure the margin matches the above sections -->
+            <!-- this container makes sure the margin matches the above sections -->
             <div class="container projects-card">
                 <div class="row text-start">
+                    <!-- include project image or video -->
                     <div class="col-lg-6 projects-col-image">
+                        <!-- change the html tag of the media based on img/vid -->
                         {% if project.file_img_vid == "img" %}
                         <img class="projects-img-vid img-fluid" src="{% static project.file %}">
                         {% else %}
@@ -137,7 +148,8 @@
                         </video>
                         {% endif %}
                     </div>
-                    <!-- make text ordered first on larger screens -->
+                    <!-- include project description, technologies and icons -->
+                    <!-- make text ordered first on larger screens, on bottom for small screens -->
                     <div class="col-lg-6 projects-text-col order-lg-first">
                         <h2>{{ project.title }}</h2>
                         <p>{{ project.description }}</p>
@@ -163,7 +175,9 @@
                             </div>
                         </div>
                         </div>
+                    <!-- project description, technologies and icons -->
                     </div>
+                <!-- project row -->
                 </div>
             </div>
         </div>
@@ -175,6 +189,7 @@
     <div class="container-fluid contact">
         <div class="container">
             <div class="row contact-text-row">
+                <!-- include contact prompt and email button -->
                 <div class="col-lg-8">
                     <h2 class="mb-4">Have a question? Or would like to chat?</h2>
                     <a class="contact-button" href = "mailto: dyzhang32@gmail.com">
@@ -183,6 +198,7 @@
                 </div>
             </div>
             <hr class="mt-2">
+            <!-- include copyright and details of site -->
             <div class="row justify-content-lg-between contact-footer-row">
                 <div class="col-lg-4">
                     <p>&copy; Copyright 2022, David Zhang</p>
