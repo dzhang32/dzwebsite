@@ -123,6 +123,7 @@ STATICFILES_DIRS = [BASE_DIR / "static"]
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
+# add logs so that output of heroku logs -t -a app_name are verbose and easier to debug
 LOGGING = {
     "version": 1,
     "disable_existing_loggers": False,
