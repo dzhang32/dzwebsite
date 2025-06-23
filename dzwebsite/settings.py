@@ -10,6 +10,7 @@ For the full list of settings and their values, see
 https://docs.djangoproject.com/en/4.0/ref/settings/
 """
 
+import os
 from pathlib import Path
 
 import dj_database_url
@@ -27,7 +28,7 @@ DEBUG = False
 ALLOWED_HOSTS = ['your-service-name.onrender.com']
 
 # uncomment out if you want to run locally using python manage.py runserver
-# SECRET_KEY = "arbitrary_key"
+SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY")
 
 # Application definition
 
