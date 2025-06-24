@@ -23,7 +23,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = ["dzhang32.pythonanywhere.com", "localhost", "127.0.0.1"]
+ALLOWED_HOSTS = ["dzhang32.pythonanywhere.com"]
 
 # uncomment out if you want to run locally using python manage.py runserver
 SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY")
@@ -165,7 +165,3 @@ LOGGING = {
         },
     },
 }
-
-import django_on_heroku
-
-django_on_heroku.settings(locals(), logging=False)
