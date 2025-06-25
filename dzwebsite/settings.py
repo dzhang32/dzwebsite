@@ -26,7 +26,7 @@ DEBUG = False
 ALLOWED_HOSTS = ["dzhang32.pythonanywhere.com", "127.0.0.1"]
 
 # uncomment out if you want to run locally using python manage.py runserver
-SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY")
+SECRET_KEY = "test"  # os.environ.get("DJANGO_SECRET_KEY")
 
 # Application definition
 
