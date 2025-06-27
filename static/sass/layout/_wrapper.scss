@@ -106,10 +106,10 @@
 	}
 
 	.wrapper {
-		background-color: _palette(bg);
+		background-color: _palette(color-primary-darker);
 		margin: _size(wrapper-edges, large) 0;
 		position: relative;
-		@include wrapper-edges-color(_palette(bg));
+		@include wrapper-edges-color(_palette(color-primary-darker));
 
 		&:before, &:after {
 			background-repeat: no-repeat;
