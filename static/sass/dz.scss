@@ -1,3 +1,25 @@
 .hl-1 {
     color: _palette(color-highlight);
   }
+
+.col a {
+  border-bottom: none; /* Remove underline */
+  transition: 
+    color 0.2s,
+    background 0.2s,
+    transform 0.2s;
+  border-radius: 50%;  /* For a circular background on hover */
+  padding: 0.2em;      /* Space for background */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.col a:hover {
+  transform: scale(1.15);        
+  text-decoration: none;         
+}
+
+.content p {
+    margin-bottom: 1em;
+}
