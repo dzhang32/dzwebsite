@@ -1,6 +1,27 @@
 @import url(fontawesome-all.min.css);
 @import url("https://fonts.googleapis.com/css?family=Raleway:200,700|Source+Sans+Pro:300,600,300italic,600italic");
 
+/* Added by David Zhang */
+
+:root {
+    --color-primary: #0876B1;
+    --color-primary-dark: #055681;
+    --color-primary-darker: #034061;
+    --color-primary-light: #2C86B5;
+    --color-primary-lighter: #559EC5;
+    --color-highlight: #FF8B00;
+    --color-highlight-light: #FFA234;
+    --color-highlight-lighter: #FFB966;
+    --color-highlight-plain: #f1f1f1d7;
+    --font-family-h1: "Hahmlet";
+    --font-family-h2: "Roboto";
+    --font-family-p: "Hind Guntur";
+}
+
+.hl-1 {
+    color: var(--color-highlight);
+}
+
 /*
 	Solid State by HTML5 UP
 	html5up.net | @ajlkn
@@ -3466,7 +3487,7 @@ input, select, textarea {
 			#banner {
 				padding: 7em 0 8.25em 0 ;
 				background-color: #2e3141;
-				background-image: linear-gradient(to top, rgba(46, 49, 65, 0.8), rgba(46, 49, 65, 0.8)), url("/static/landing/background.jpg");
+				background-image: linear-gradient(to top, rgba(46, 49, 65, 0.5), rgba(46, 49, 65, 0.5)), url("/static/landing/background.jpg");
 				background-size: auto,
  cover;
 				background-position: center,
