@@ -2558,6 +2558,7 @@ button:disabled,
   letter-spacing: 0.1em;
   line-height: 2;
   text-transform: uppercase;
+  padding-bottom: 25px;
 }
 @media screen and (max-width: 1280px) {
   #banner {

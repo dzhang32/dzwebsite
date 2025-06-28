@@ -68,6 +68,7 @@
 			letter-spacing: _font(kern-heading);
 			line-height: 2;
 			text-transform: uppercase;
+			padding-bottom: 25px;
 		}
 
 		@include breakpoint('<=large') {
