@@ -1,0 +1,85 @@
+<!-- insures that the base.html is included before this template -->
+{% extends "base.html" %}
+{% load static %}
+
+{% block page_content %}
+
+<!-- Page Wrapper -->
+<div id="page-wrapper">
+
+<!-- Banner -->
+<section id="banner">
+    <div class="inner">
+        <div class="logo">
+            <span class="icon fa-solid fa-dna"></span>
+        </div>
+        <h2>Hi, I'm David</h2>
+        <p>
+            I build
+            <!-- highlight the key words in othe highlight colour -->
+            <span class="hl-1">robust</span>,
+            <span class="hl-1">user-friendly</span>
+            bioinformatic tools
+        </p>
+    </div>
+</section>
+
+<!-- Wrapper -->
+<section id="wrapper">
+
+    <!-- One -->
+        <section id="one" class="wrapper spotlight style1">
+            <div class="inner">
+                <a class="image"><img src="{% static description.img %}" alt="" /></a>
+                <div class="content">
+                    <h2 class="major">I enjoy developing software that uses biological data to improve patient lives</h2>
+                    <p>
+                        During my PhD, I released several bioinformatic tools which focused on increasing the rate of genetic diagnoses.
+                        I found myself gripped by the problem-solving and continuous learning opportunities offered by the field of software engineering.
+                        Led by the desire to pair my bioinformatics knowledge with my interest in software engineering, I decided to move to my current role in the Biotech sector, where I have had experience in the drug discovery and diagnostics space.
+                    </p>
+                    <div class="col">
+                        <a href={{ description.github }} class="fab fa-github fa-2x"></a>
+                        <a href={{ description.linkedin }} class="fab fa-linkedin fa-2x"></a>
+                        <a href={{ description.googlescholar }} class="ai ai-google-scholar ai-2x"></a>
+                        <a href={{ description.cv }} class="ai ai-cv ai-2x"></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!-- Four -->
+        <section id="four" class="wrapper alt style1">
+            <div class="inner">
+                <h2 class="major">Open-source projects</h2>
+                <section class="features">
+                    {% for project in projects %}
+                    <article>
+                        <a class="image"><img src="{% static project.file %}" alt="" /></a>
+                        <h3 class="major">{{ project.title }}</h3>
+                        
+                        <p class="project-description">{{ project.description }}</p>
+                        <div class="links">
+                            {% if project.github is not None %}
+                            <a href={{ project.github }} class="fab fa-github fa-2x"></a>
+                            {% endif %}
+                            {% if project.publication is not None %}
+                            <a href={{ project.publication }} class="fas fa-book fa-2x"></a>
+                            {% endif %}
+                        </div>
+                        <div class="col-lg-6">
+                            {% for tech in project.technologies.all %}
+                                <p class="projects-tech">{{ tech.name }}</p>
+                            {% endfor %}
+                        </div>
+                        <div>
+                    </article>
+                    {% endfor %}
+                </section>
+            </div>
+        </section>
+</section>
+
+</div>
+
+{% endblock %}
