@@ -10,6 +10,62 @@
 	<link rel="stylesheet" href="{% static 'css/main.css' %}" />
 	<noscript><link rel="stylesheet" href="{% static 'css/noscript.css' %}" /></noscript>
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+
+	<!-- Override style to ensure image and text are stacked on mobile -->
+    <style>
+        @media screen and (max-width: 736px) {
+            .wrapper.spotlight .inner {
+                display: flex !important;
+                flex-direction: column !important;
+            }
+            
+            .wrapper.spotlight .inner .image {
+                order: 1;
+                margin: 0 auto 2em auto !important;
+                width: 12em;
+            }
+            
+            .wrapper.spotlight .inner .content {
+            order: 2;
+            width: 100%;
+            text-align: center !important;  /* Added this line */
+        	}
+
+        	/* Add this to center the social media icons */
+        	.wrapper.spotlight .inner .content .col {
+                justify-content: center !important;
+                display: flex !important;
+                gap: 1em !important;
+            }
+
+			/* New styles for projects */
+			.features {
+            display: block !important;
+        }
+
+        .features article {
+            width: 100% !important;
+            margin: 0 0 3em 0 !important;
+            padding: 1.5em !important;
+        }
+
+        .features article .image {
+            height: 250px !important;
+            width: calc(100% + 3em) !important;
+            margin: -1.5em -1.5em 1.5em -1.5em !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+        }
+
+        .features article .image img {
+            max-width: 100% !important;
+            max-height: 100% !important;
+            object-fit: contain !important;
+        }
+			
+        }
+    </style>
 </head>
 
 <body class="is-preload">
