@@ -233,7 +233,7 @@ h1 span, h2 span, h3 span, h4 span, h5 span, h6 span {
   font-weight: 200;
 }
 h1.major, h2.major, h3.major, h4.major, h5.major, h6.major {
-  padding-bottom: 1em;
+  padding-bottom: 0em;
   border-bottom: solid 2px rgba(255, 255, 255, 0.125);
 }
 
@@ -3115,6 +3115,18 @@ body.is-preload #banner p {
   text-decoration: none;
 }
 
+.links a {
+  border-bottom: none;
+  transition: color 0.2s, background 0.2s, transform 0.2s;
+  margin-bottom: 15px;
+  margin-right: 5px;
+}
+
+.links a:hover {
+  transform: scale(1.15);
+  text-decoration: none;
+}
+
 .content p {
   margin-bottom: 1em;
 }
@@ -3124,7 +3136,12 @@ body.is-preload #banner p {
   border-radius: 9999px;
   display: inline-flex;
   margin-bottom: 20px;
+  margin-right: 2px;
   padding: 4px 13px 4px 13px;
+}
+
+.project-description {
+  margin-bottom: 15px;
 }
 
 /*# sourceMappingURL=main.css.map */

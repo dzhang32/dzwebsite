@@ -20,6 +20,21 @@
   text-decoration: none;         
 }
 
+.links a {
+  border-bottom: none;
+  transition: 
+    color 0.2s,
+    background 0.2s,
+    transform 0.2s;
+  margin-bottom: 15px;
+  margin-right: 5px;
+}
+    
+.links a:hover {
+    transform: scale(1.15);        
+    text-decoration: none;         
+  }
+
 .content p {
     margin-bottom: 1em;
 }
@@ -29,5 +44,10 @@
     border-radius: 9999px;
     display: inline-flex;
     margin-bottom: 20px;
+    margin-right: 2px;
     padding: 4px 13px 4px 13px;
+}
+
+.project-description {
+    margin-bottom: 15px;
 }
