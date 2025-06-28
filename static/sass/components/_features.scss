@@ -23,17 +23,30 @@
 			}
 
 			.image {
+  				height: 250px;             // Set your desired height
+				display: flex;             // Use flex to center the image
+				align-items: center;       // Vertically center
+				justify-content: center;   // Horizontally center
+				overflow: hidden;          // Hide any overflow (optional)
+				margin: 0 auto;            // Center the container itself if needed
+				border-radius: 10px;       // Optional: rounded corners
+				box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+				background: #fff;
 				border-radius: _size(border-radius) _size(border-radius) 0 0;
-				display: block;
 				margin-bottom: 1.75em;
 				margin-left: -1.75em;
 				margin-top: -1.75em;
 				position: relative;
+				padding: 5px 0px 5px 0px;
 				width: calc(100% + #{3.5em});
 
 				img {
 					border-radius: _size(border-radius) _size(border-radius) 0 0;
-					width: 100%;
+					max-width: 100%;
+					max-height: 100%;
+					object-fit: contain;       // Keep aspect ratio, no cropping
+					display: block;
+					background: transparent; 
 				}
 			}
 		}
