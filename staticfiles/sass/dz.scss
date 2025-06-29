@@ -20,6 +20,16 @@
   text-decoration: none;         
 }
 
+.tech-span {
+    margin-right: 5px;
+}
+
+.contact-span {
+    display: inline-block;
+    vertical-align: top; 
+    padding-top: 11px;
+}
+
 .links a {
   border-bottom: none;
   transition: 
@@ -51,4 +61,3 @@
 .project-description {
     margin-bottom: 15px;
 }
-
