@@ -65,7 +65,13 @@
                 <section class="features">
                     {% for project in projects %}
                     <article>
+                        {% if project.file_img_vid == "img" %}
                         <a class="image"><img src="{% static project.file %}" alt="" /></a>
+                        {% else %}
+                        <video controls="controls" class="image">
+                            <source src="{% static project.file %}">
+                        </video>
+                        {% endif %}
                         <h3 class="major">{{ project.title }}</h3>
                         
                         <p class="project-description">{{ project.description }}</p>
