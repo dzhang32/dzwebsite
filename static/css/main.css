@@ -3116,6 +3116,16 @@ body.is-preload #banner p {
   text-decoration: none;
 }
 
+.tech-span {
+  margin-right: 5px;
+}
+
+.contact-span {
+  display: inline-block;
+  vertical-align: top;
+  padding-top: 11px;
+}
+
 .links a {
   border-bottom: none;
   transition: color 0.2s, background 0.2s, transform 0.2s;
