@@ -8,7 +8,7 @@ def index(request):
     description = Description.objects.get(first_name="David")
     # retrieve the projects, ordering desc order (via the "-")
     # order has the highest priority as the largest number for easier future additions
-    projects = Projects.objects.order_by("order")
+    projects = Projects.objects.order_by("order", "pk")
     technologies = Technologies.objects.order_by("name")
 
     context = {
