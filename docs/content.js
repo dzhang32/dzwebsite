@@ -1,5 +1,5 @@
 // All text and pictures on the page.
-// Facts come from the current site (db.sqlite3) and the CV (cv/data/cv.yaml, 2026-12-22).
+// Facts come from the CV (data/cv.yaml in the dzhang32/cv repo).
 
 const SITE = {
   intro:
