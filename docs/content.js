@@ -87,7 +87,7 @@ const SITE = {
     {
       id: "site", name: "Portfolio website", tools: ["JavaScript"],
       text: "A home for my favourite open-source projects. Developed with the help of Claude Code.",
-      links: [["GitHub", "https://github.com/dzhang32/dzhang32.github.io"]],
+      links: [["GitHub", "https://github.com/dzhang32/dzwebsite"]],
     },
   ],
 };
