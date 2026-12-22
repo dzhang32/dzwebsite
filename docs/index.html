@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>David Zhang, AI engineer</title>
+<meta name="description" content="David Zhang is an AI engineer at Novartis, with a background in software engineering and bioinformatics.">
+<!-- Link previews. The two addresses must match the place where the site is hosted. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="David Zhang, AI engineer">
+<meta property="og:description" content="I take agentic AI applications from proof of concept to production, with a background in software engineering and bioinformatics.">
+<meta property="og:url" content="https://dzhang32.github.io/">
+<meta property="og:image" content="https://dzhang32.github.io/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A DNA helix that runs into a software stack and then into a system of AI agents">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2a201a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232a201a'/%3E%3Cpath d='M9 5c0 11 14 11 14 22M23 5c0 11-14 11-14 22' fill='none' stroke='%23a5d3bd' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/logo.css">
+<style>
+/* Smoked oak, ash, celadon and straw */
+:root{
+  color-scheme:dark;
+  --oak:#2a201a;--plank:#382b24;--edge:#5a493f;--ash:#f5ece2;--dust:#c9baad;--celadon:#a5d0ba;--straw:#f0cb7c;
+  --t1:var(--celadon);--t2:var(--straw);--t3:#5d6f63;--tk:var(--ash);--tp:#2a201a;
+  --gut:clamp(18px,4.4vw,72px);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--oak);color:var(--ash);font:400 17px/1.55 "Mona Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.05;text-wrap:balance}p{text-wrap:pretty}
+ul,dl,dd{margin:0;padding:0;list-style:none}
+a{color:inherit;text-underline-offset:.24em;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}
+a:hover{text-decoration-color:currentColor}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--straw);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1400px;margin-inline:auto;padding-inline:var(--gut)}
+.skip{position:absolute;left:16px;top:-60px;background:var(--ash);color:var(--oak);padding:10px 16px;z-index:9}.skip:focus{top:12px}
+nav{display:flex;align-items:center;gap:30px;padding-block:22px;font-weight:500}
+nav a{text-decoration:none;padding-block:10px}nav a:hover{text-decoration:underline}
+nav .me{margin-right:auto;display:flex;gap:12px;align-items:center;font-weight:600}
+.logo{width:28px;height:34px;background:var(--celadon);-webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat}
+
+/* Hero */
+.top{min-height:min(100svh,940px);display:flex;flex-direction:column}.top>.wrap{width:100%}
+.hi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:20px clamp(32px,6vw,100px);align-items:end;padding-top:clamp(16px,2.8vh,44px)}
+h1{white-space:nowrap;font-size:clamp(50px,6.6vw,100px);font-weight:600;font-stretch:112%;letter-spacing:-.045em;line-height:.95}
+.hi p{font-size:clamp(17px,1.35vw,20px);color:var(--dust);max-width:36em}
+.go-to{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;margin-top:18px;font-weight:600}
+.go-to a{padding-block:10px}
+.go-to .main{background:var(--celadon);color:#14211a;text-decoration:none;border-radius:10px;padding:11px 20px;transition:background .2s}
+.go-to .main:hover{background:#bfe3d0}.go-to .main:active{transform:scale(.98)}
+button,a,summary{touch-action:manipulation}
+
+/* The picture: DNA, then software, then AI agents */
+.story{flex:1;display:flex;flex-direction:column;position:relative;margin-top:clamp(12px,2vh,28px);padding-bottom:22px}
+.story canvas{display:block;width:100%;flex:1 1 0;min-height:330px;max-height:520px}
+.stages{list-style:none;margin:6px 0 0;padding:0;display:grid}
+.stages a{display:inline-block;text-decoration:none;color:var(--dust);line-height:1.4;padding:6px 0}
+.stages strong{display:block;font-size:clamp(23px,2vw,30px);font-weight:600;font-stretch:108%;letter-spacing:-.025em;color:var(--ash);line-height:1.2;margin-bottom:3px}
+.stages a:hover strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.18em}
+.stages span{display:block;font-size:16px}
+.hold{position:absolute;right:calc(max((100vw - 1400px)/2,0px) + var(--gut) - 12px);bottom:26px;width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:50%;background:none;color:var(--dust);cursor:pointer;transition:background .2s,color .2s}
+.hold:hover{background:var(--plank);color:var(--ash)}
+.hold svg{width:18px;height:18px;fill:currentColor}
+.hold [data-p],.hold[aria-pressed=true] [data-r]{display:none}.hold[aria-pressed=true] [data-p]{display:block}
+
+/* Projects: PAIR TFL leads */
+section{padding-block:clamp(56px,7vw,110px)}
+h2{font-size:clamp(34px,4vw,64px);font-weight:600;font-stretch:110%;letter-spacing:-.035em}
+.bar{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:baseline;justify-content:space-between;margin-bottom:clamp(24px,3vw,44px)}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,1.4vw,22px)}
+.p{grid-column:span 2;background:var(--plank);border-radius:18px;display:flex;flex-direction:column;overflow:clip;transition:background .25s}
+.p:hover{background:#42342c}
+.p .pic{padding:8% 12% 4%}
+.p .txt{padding:10px 26px 24px;display:flex;flex-direction:column;flex:1}
+.p h3{font-size:25px;font-weight:600;letter-spacing:-.02em;margin-bottom:9px}
+.p .txt p{color:var(--dust);font-size:16.5px}
+.p .go{margin-top:auto;padding-top:14px;display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;font-weight:600}
+.p .go span{color:var(--dust);font-weight:400;font-size:15px;margin-right:auto}
+.p .go a{padding-block:8px;position:relative;z-index:1}
+/* the first link covers the whole card */
+.p{position:relative}.p .go a:first-of-type{position:static}.p .go a:first-of-type::after{content:"";position:absolute;inset:0;border-radius:18px}
+.p .go a:first-of-type:focus-visible{outline:0}.p .go a:first-of-type:focus-visible::after{outline:2px solid var(--straw);outline-offset:-3px}
+.whole{white-space:nowrap}
+.p:first-child{grid-column:span 4;flex-direction:row;align-items:center}
+.p:first-child .pic{flex:1.1;padding:5%}.p:first-child .txt{flex:1;padding:36px 40px 32px 8px;align-self:stretch;justify-content:center}
+.p:first-child .go{margin-top:0}
+@media(min-width:901px){.p:last-child{grid-column:1/-1;flex-direction:row;align-items:center}.p:last-child .pic{flex:0 0 33%;padding:3% 6%}.p:last-child .txt{padding:26px 40px;gap:4px}.p:last-child .go{margin-top:0}}
+.p:first-child h3{font-size:clamp(34px,3.2vw,50px)}.p:first-child .txt p{font-size:18px}
+
+.about{display:grid;grid-template-columns:clamp(240px,23vw,320px) minmax(0,46rem);gap:clamp(28px,6vw,96px);align-items:start}
+.about img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
+.about .big{font-size:clamp(23px,2.1vw,32px);line-height:1.32;font-weight:500;letter-spacing:-.012em;margin:24px 0 16px}
+.about p+p{margin-top:12px;color:var(--dust);max-width:40em}
+dl{display:grid;grid-template-columns:auto 1fr;gap:12px 32px;margin-top:32px}
+dt{color:var(--dust)}dd{font-weight:500}dd a{margin-right:20px;display:inline-block}
+details{border-bottom:1px solid var(--edge)}
+.roles details:first-of-type{margin-top:28px}
+summary{display:grid;gap:8px 24px;align-items:baseline;padding:22px 0;cursor:pointer;list-style:none;font-size:18px}
+summary::-webkit-details-marker{display:none}
+@media(min-width:641px){summary{grid-template-columns:minmax(0,1.6fr) minmax(0,1.2fr) 7.5em 28px}summary span:last-of-type{justify-self:end}}
+summary strong{font-size:clamp(20px,1.8vw,27px);font-weight:600;letter-spacing:-.015em}
+summary span{color:var(--dust)}
+summary i{width:14px;height:14px;align-self:center;justify-self:end;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 100% no-repeat;transition:rotate .25s}
+details[open] summary i{rotate:45deg}
+summary:hover strong{color:var(--celadon)}
+details p{max-width:44em;padding-bottom:12px;color:var(--dust)}details p:last-child{padding-bottom:28px}
+/* The demo video opens over the page */
+html:has(dialog[open]){overflow:hidden}
+dialog{width:min(1180px,94vw);max-width:none;max-height:none;padding:0;border:0;border-radius:18px;background:var(--plank);color:var(--ash);overflow:clip}
+dialog::backdrop{background:rgb(18 13 10/.82)}
+dialog video{display:block;width:100%;height:auto;max-height:78vh;aspect-ratio:1322/720;background:var(--oak)}
+dialog div{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 24px;font-weight:600}
+dialog button{min-height:44px;padding:0 14px;border:0;border-radius:10px;background:none;font-weight:600;cursor:pointer}dialog button:hover{background:var(--edge)}
+footer{border-top:1px solid var(--edge);padding-block:40px;display:flex;flex-wrap:wrap;gap:10px 28px}
+footer span{margin-right:auto;color:var(--dust)}footer a{font-weight:500}
+
+@media(max-width:900px){
+  .top{min-height:0}
+  .hi{grid-template-columns:minmax(0,1fr)}
+  .story{display:block;margin-top:40px;padding-bottom:0}
+  .story canvas{height:100%;max-height:none;min-height:0}
+  .stages{position:absolute;inset:0;display:block;margin:0}
+  .stages li{position:absolute;left:var(--gut);right:var(--gut)}
+  .hold{top:-8px;bottom:auto;right:calc(var(--gut) - 12px)}
+  .p,.p:first-child{grid-column:span 3}
+  .p:first-child{grid-column:1/-1}
+  .about{grid-template-columns:minmax(0,1fr)}.about img{max-width:220px}
+}
+@media(max-width:640px){
+  nav{gap:14px;font-size:16px}nav .me{white-space:nowrap}
+  footer{gap:2px 18px}footer span{flex-basis:100%}dd a,footer a{padding-block:9px}dd a:last-child{margin-right:0}
+  .p:not(:first-child) .pic{padding:7% 22% 0}
+  .p,.p:first-child{grid-column:1/-1;flex-direction:column;align-items:stretch}
+  .p:first-child .txt{padding:10px 26px 24px}
+  dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:14px}
+  summary{grid-template-columns:minmax(0,1fr) 28px}summary span{grid-column:1}summary i{grid-area:1/2}
+}
+@media(prefers-reduced-motion:reduce){.hold{display:none}html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+<div class="top" id="top">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="me" href="#top"><span class="logo"></span>David Zhang</a>
+      <a href="#projects">Projects</a><a href="#about">About</a><a href="https://dzhang32.github.io/cv/">CV</a>
+    </nav>
+    <div class="hi">
+      <h1>Hi, I’m David</h1>
+      <div><p id="intro"></p><noscript><p>This page needs JavaScript to show my projects. You can also find them on <a href="https://github.com/dzhang32">my GitHub page</a>.</p></noscript><div class="go-to"><a class="main" href="#projects">See my open-source projects</a><a href="https://dzhang32.github.io/cv/">Read my CV</a></div></div>
+    </div>
+  </div>
+  <div class="story" id="story">
+    <canvas id="strand" role="img" aria-label="A DNA double helix opens. Its strands run into a software stack with four layers: packages in Python, R and Rust, pipelines in Nextflow, containers with Docker and Kubernetes, and the cloud with AWS. From there they reach an AI agent system: an orchestrator, four subagents in parallel, evals with a retry loop, and human review."></canvas>
+    <ol class="stages" id="stages" aria-label="My path"></ol>
+    <button class="hold" id="hold" type="button" aria-pressed="false" aria-label="Pause the animation"><svg viewBox="0 0 18 18" aria-hidden="true"><path data-r d="M4 2h3.5v14H4zM10.5 2H14v14h-3.500z"/><path data-p d="M4 1.500l12 7.500-12 7.500z"/></svg></button>
+  </div>
+</div>
+
+<main>
+  <section class="wrap" id="projects" style="padding-top:clamp(28px,4vw,56px)">
+    <div class="bar"><h2>Projects</h2></div>
+    <div class="grid" id="grid"></div>
+  </section>
+  <section class="wrap about" id="about">
+    <img src="assets/portrait.jpg" width="880" height="1100" alt="David Zhang, smiling, in a red scarf and a grey jacket">
+    <div><h2>About me</h2><div id="bio"></div><dl id="facts"></dl></div>
+  </section>
+  <section class="wrap roles" id="path"><h2>Where I have worked</h2><div id="roles"></div></section>
+</main>
+<div class="wrap"><footer id="foot"></footer></div>
+
+<dialog id="demo" aria-labelledby="demo-name"><div><span id="demo-name"></span><button type="button">Close</button></div><video controls playsinline muted preload="none"></video></dialog>
+
+<script src="content.js"></script>
+<script src="strand.js"></script>
+<script>
+{
+const $=(s)=>document.querySelector(s);
+
+// ---- Page text ----
+$("#intro").innerHTML=whole(SITE.intro);
+$("#bio").innerHTML=SITE.about.map((t,i)=>`<p class="${i?"":"big"}">${whole(t)}</p>`).join("");
+$("#facts").innerHTML=`<dt>Languages</dt><dd>${SITE.languages.join(", ")}</dd><dt>Technologies</dt><dd>${SITE.technologies.join(", ")}</dd><dt>Elsewhere</dt><dd>${linkList(SITE.links)}</dd>`;
+$("#roles").innerHTML=SITE.path.map((r,i)=>`<details id="role-${r.id}" ${i?"":"open"}><summary><strong>${r.role}</strong><span>${r.org}</span><span>${r.years}</span><i></i></summary><p>${r.text}</p>${i?"":`<p>${SITE.award}</p>`}</details>`).join("");
+$("#foot").innerHTML=`<span>David Zhang, London</span>${linkList(SITE.links)}`;
+$("#grid").innerHTML=SITE.projects.map(p=>`<article class="p host"><div class="pic">${THUMB(p.id)}</div>
+  <div class="txt"><h3>${p.name}</h3><p>${whole(p.text)}</p><div class="go"><span>${p.tools.join(", ")}</span>${linkList(p.links,p.name)}</div></div></article>`).join("");
+
+// ---- The three stages: each one opens the matching roles ----
+$("#stages").innerHTML=SITE.stages.map((s,i)=>`<li><a href="#role-${s.open[0]}" data-i="${i}"><strong>${s.name}</strong><span>${s.text}</span><span>${s.years}</span></a></li>`).join("");
+document.querySelectorAll("#stages a").forEach(a=>{const i=+a.dataset.i;
+  a.addEventListener("click",()=>openRoles(a.hash));
+  a.addEventListener("pointerenter",()=>STRAND.light(i));
+  a.addEventListener("focus",()=>{if(a.matches(":focus-visible"))STRAND.light(i)});
+  for(const off of ["pointerleave","blur"])a.addEventListener(off,()=>STRAND.light(null))});
+// ---- A video link plays on the page; without this script it opens the file ----
+const demo=$("#demo"),film=$("#demo video");
+document.querySelectorAll('#grid a[href$=".mp4"]').forEach(a=>a.addEventListener("click",e=>{
+  if(e.metaKey||e.ctrlKey||e.shiftKey)return;
+  e.preventDefault();$("#demo-name").textContent=a.closest("article").querySelector("h3").textContent+" demo";
+  film.src=a.getAttribute("href");demo.showModal();film.play().catch(()=>{})}));
+demo.addEventListener("close",()=>film.pause());
+demo.addEventListener("click",e=>{if(e.target===demo||e.target.tagName==="BUTTON")demo.close()});
+function openRoles(hash){const s=SITE.stages.find(s=>s.open.some(id=>"#role-"+id===hash));
+  if(s)document.querySelectorAll(".roles details").forEach(d=>{d.open=s.open.includes(d.id.slice(5))})}
+addEventListener("hashchange",()=>openRoles(location.hash));openRoles(location.hash);
+$("#hold").addEventListener("click",e=>e.currentTarget.setAttribute("aria-pressed",STRAND.hold()));
+STRAND.start();
+}
+</script>
+</body>
+</html>
